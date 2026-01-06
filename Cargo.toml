@@ -1,0 +1,20 @@
+[package]
+name = "shade-attestation"
+version = "0.1.0"
+license = "MIT OR Apache-2.0"
+edition = "2021"
+
+[dependencies]
+borsh = { version = "1.6.0", features = ["derive"] }
+dcap-qvl = { version = "0.3.4", default-features = false, features = ["contract", "borsh", "std"] }
+derive_more = { version = "2.1.1", features = ["from", "deref", "into", "as_ref", "constructor"] }
+dstack-sdk-types = { version = "0.1.2", features = ["borsh"] }
+hex = { version = "0.4.3", features = ["serde"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.148"
+serde_with = { version = "3.16.1", features = ["hex"] }
+sha2 = "0.10.9"
+thiserror = "2.0.17"
+tracing = "0.1.44"
+
+[dev-dependencies]

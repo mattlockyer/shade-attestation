@@ -1,0 +1,22 @@
+# Build artifacts
+/target/
+
+# Environment files
+.env
+.env.*
+*.env
+
+# IDE/Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Debug
+*.log
+
